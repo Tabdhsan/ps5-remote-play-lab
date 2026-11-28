@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# measurement data: contains screens, network details and console identifiers
+*.mov
+*.MOV
+*.mp4
+*.raw
+*.npy
+*.npz
+*.png
+*.jpg
+*.wav
+*.log
+*.csv
+health_raw.txt
+work/
